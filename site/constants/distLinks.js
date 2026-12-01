@@ -28,7 +28,7 @@ export const DIST_LINKS = [
     alt: 'Fontspring',
   },
   {
-    url: 'https://www.etsy.com/shop/laurenashpole',
+    url: 'https://laurenashpole.etsy.com',
     imgSrc: '/images/dist/etsy.png',
     imgWidth: '300',
     imgHeight: '171',
