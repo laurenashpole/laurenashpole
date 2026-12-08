@@ -44,6 +44,16 @@ const Font = ({ font }) => {
     }
   `;
 
+  const previewStyles = (font.previews.files || [])
+    .map((file) => {
+      if (!file.name || !file.woff.url || !file.woff2.url) {
+        return '';
+      }
+
+      return `@font-face{font-family:'${file.name}';src:url(${file.woff.url}) format('woff'),url(${file.woff2.url}) format('woff2');font-weight:400;font-style:normal;font-display: block;}`;
+    })
+    .join('');
+
   return (
     <Layout
       meta={{
@@ -56,6 +66,7 @@ const Font = ({ font }) => {
     >
       <Head>
         <style dangerouslySetInnerHTML={{ __html: font.previews.css }} />
+        <style>{previewStyles}</style>
       </Head>
 
       <Content font={font} />

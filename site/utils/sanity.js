@@ -42,7 +42,13 @@ const FONT_QUERY = `*[_type == 'font' && slug.current == $slug][0] {
     previews {
       ...,
       "files": files[] {
-        "url": asset->url
+        name,
+        woff {
+          "url": asset->url
+        },
+        woff2 {
+          "url": asset->url
+        }
       }
     },
     downloads {
