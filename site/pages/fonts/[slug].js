@@ -65,8 +65,8 @@ const Font = ({ font }) => {
       }}
     >
       <Head>
-        <style dangerouslySetInnerHTML={{ __html: font.previews.css }} />
         <style>{previewStyles}</style>
+        <style dangerouslySetInnerHTML={{ __html: font.previews.css }} />
       </Head>
 
       <Content font={font} />
