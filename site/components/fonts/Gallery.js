@@ -19,7 +19,7 @@ const Gallery = ({ font }) => {
             data-pin-do="buttonPin"
             data-pin-tall="true"
             data-pin-round="true"
-            href={`https://www.pinterest.com/pin/create/button/?url=https://laurenashpole.com/fonts/${font.slug}&media=${activeIndex === 0 && font.images.pinterest.url ? font.images.pinterest.url : font.images.gallery[activeIndex].url}&description=${font.name}%20font%20poster`}
+            href={`https://www.pinterest.com/pin/create/button/?url=https://laurenashpole.com/fonts/${font.slug}&media=${activeIndex === 0 && (font.images.pinterest || {}).url ? font.images.pinterest.url : font.images.gallery[activeIndex].url}&description=${font.name}%20font%20poster`}
           >
             <img
               src="//assets.pinterest.com/images/pidgets/pinit_fg_en_round_red_32.png"
