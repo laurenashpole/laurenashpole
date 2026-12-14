@@ -1,5 +1,5 @@
-import { StringIcon } from "@sanity/icons";
-import { defineField, defineType } from "sanity"
+import { StringIcon } from '@sanity/icons';
+import { defineField, defineType } from 'sanity';
 
 export default defineType({
   name: 'font',
@@ -10,13 +10,13 @@ export default defineType({
     {
       name: 'prices',
       title: 'Prices',
-      options: { columns: 2 }
+      options: { columns: 2 },
     },
-      {
+    {
       name: 'dates',
       title: 'Dates',
-      options: { columns: 2 }
-    }
+      options: { columns: 2 },
+    },
   ],
   fields: [
     defineField({
@@ -27,16 +27,16 @@ export default defineType({
     defineField({
       name: 'name',
       type: 'string',
-      validation: (Rule) => Rule.required()
+      validation: (Rule) => Rule.required(),
     }),
     defineField({
       name: 'slug',
       type: 'slug',
       options: {
         source: 'name',
-        slugify: (input) => input.toLowerCase().replace(/\s+/g, '-')
+        slugify: (input) => input.toLowerCase().replace(/\s+/g, '-'),
       },
-      validation: (Rule) => Rule.required()
+      validation: (Rule) => Rule.required(),
     }),
     defineField({
       name: 'date_created',
@@ -86,17 +86,17 @@ export default defineType({
                   { title: 'Etsy', value: 'Etsy' },
                   { title: 'Font Bundles', value: 'Font Bundles' },
                   { title: 'So Fontsy', value: 'So Fontsy' },
-                ]
-              }
+                ],
+              },
             }),
             defineField({
               name: 'url',
               title: 'URL',
               type: 'url',
-            })
-          ]
-        }
-      ]
+            }),
+          ],
+        },
+      ],
     }),
     defineField({
       name: 'tags',
@@ -105,8 +105,8 @@ export default defineType({
         {
           type: 'reference',
           to: [{ type: 'fontTag' }],
-        }
-      ]
+        },
+      ],
     }),
     defineField({
       name: 'images',
@@ -118,13 +118,13 @@ export default defineType({
         defineField({
           name: 'gallery',
           type: 'array',
-          of: [{ type: 'imageAlt' }]
+          of: [{ type: 'imageAlt' }],
         }),
         defineField({
           name: 'pinterest',
           type: 'image',
         }),
-      ]
+      ],
     }),
     defineField({
       name: 'previews',
@@ -136,7 +136,7 @@ export default defineType({
         defineField({
           name: 'files',
           type: 'array',
-          of: [{ type: 'file' }]
+          of: [{ type: 'file' }],
         }),
         defineField({
           name: 'css',
@@ -148,7 +148,7 @@ export default defineType({
           title: 'Alternate Classes',
           type: 'string',
         }),
-      ]
+      ],
     }),
     defineField({
       name: 'downloads',
@@ -172,14 +172,17 @@ export default defineType({
               of: [{ type: 'string' }],
               options: {
                 list: [
-                  { title: 'TrueType Font', value: 'TrueType Font'},
+                  { title: 'TrueType Font', value: 'TrueType Font' },
                   { title: 'OpenType Font', value: 'OpenType Font' },
                   { title: 'Web Font Kit', value: 'Web Font Kit' },
-                  { title: 'Additional Characters', value: 'Additional Characters' },
+                  {
+                    title: 'Additional Characters',
+                    value: 'Additional Characters',
+                  },
                 ],
               },
-            })
-          ]
+            }),
+          ],
         }),
         defineField({
           name: 'personal',
@@ -196,14 +199,14 @@ export default defineType({
               of: [{ type: 'string' }],
               options: {
                 list: [
-                  { title: 'TrueType Font', value: 'TrueType Font'},
+                  { title: 'TrueType Font', value: 'TrueType Font' },
                   { title: 'OpenType Font', value: 'OpenType Font' },
                 ],
               },
-            })
-          ]
+            }),
+          ],
         }),
-      ]
+      ],
     }),
-  ]
+  ],
 });

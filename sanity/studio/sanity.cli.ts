@@ -1,4 +1,4 @@
-import {defineCliConfig} from 'sanity/cli'
+import { defineCliConfig } from 'sanity/cli';
 
 export default defineCliConfig({
   api: {
@@ -8,4 +8,4 @@ export default defineCliConfig({
   deployment: {
     appId: '2a379036acf2e6701fd34051',
   },
-})
+});

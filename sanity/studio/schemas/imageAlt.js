@@ -1,4 +1,4 @@
-import { defineField } from "sanity"
+import { defineField } from 'sanity';
 
 export default defineField({
   name: 'imageAlt',
@@ -8,6 +8,6 @@ export default defineField({
       name: 'alt',
       title: 'Alt Text',
       type: 'string',
-    })
-  ]
-})
+    }),
+  ],
+});

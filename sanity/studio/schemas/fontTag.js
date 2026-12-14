@@ -1,5 +1,5 @@
-import { TagsIcon } from "@sanity/icons";
-import { defineField, defineType } from "sanity"
+import { TagsIcon } from '@sanity/icons';
+import { defineField, defineType } from 'sanity';
 
 export default defineType({
   name: 'fontTag',
@@ -11,7 +11,7 @@ export default defineType({
       name: 'name',
       title: 'Name',
       type: 'string',
-      validation: (Rule) => Rule.required()
+      validation: (Rule) => Rule.required(),
     }),
     defineField({
       name: 'slug',
@@ -19,14 +19,14 @@ export default defineType({
       type: 'slug',
       options: {
         source: 'name',
-        slugify: (input) => input.toLowerCase().replace(/\s+/g, '-')
+        slugify: (input) => input.toLowerCase().replace(/\s+/g, '-'),
       },
-      validation: (Rule) => Rule.required()
+      validation: (Rule) => Rule.required(),
     }),
     defineField({
       name: 'description',
       title: 'Description',
       type: 'text',
     }),
-  ]
+  ],
 });

@@ -41,12 +41,7 @@ export default [
     },
     rules: {
       semi: ['error', 'always'],
-      'import/no-anonymous-default-export': [
-        'error',
-        {
-          allowArrowFunction: true,
-        },
-      ],
+      'import/no-anonymous-default-export': 'off',
       'react/react-in-jsx-scope': 'off',
       'simple-import-sort/imports': 'error',
       'simple-import-sort/exports': 'error',

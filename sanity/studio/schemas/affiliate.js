@@ -1,4 +1,4 @@
-import { TokenIcon } from "@sanity/icons";
+import { TokenIcon } from '@sanity/icons';
 
 export default {
   name: 'affiliate',
@@ -6,19 +6,19 @@ export default {
   icon: TokenIcon,
   type: 'document',
   initialValue: {
-    is_active: false
+    is_active: false,
   },
   fields: [
     {
       name: 'name',
       type: 'string',
       title: 'Name',
-      validation: (Rule) => Rule.required()
+      validation: (Rule) => Rule.required(),
     },
     {
       name: 'is_active',
       type: 'boolean',
-      title: 'Active'
+      title: 'Active',
     },
     {
       name: 'banners',
@@ -39,7 +39,7 @@ export default {
           name: 'alt',
           type: 'string',
           title: 'Alt Text',
-          validation: rule => rule.required()
+          validation: (rule) => rule.required(),
         },
       ],
     },
@@ -51,19 +51,19 @@ export default {
         {
           name: 'url',
           type: 'url',
-          title: 'URL'
+          title: 'URL',
         },
         {
           name: 'lastVisit',
           type: 'date',
-          title: 'Last Visit'
+          title: 'Last Visit',
         },
         {
           name: 'notes',
           type: 'text',
-          title: 'Notes'
-        }
-      ]
-    }
-  ]
+          title: 'Notes',
+        },
+      ],
+    },
+  ],
 };
