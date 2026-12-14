@@ -3,9 +3,14 @@
   "workspaces": [
     "blog",
     "shared",
-    "site"
+    "site",
+    "sanity/**"
   ],
   "scripts": {
+    "deploy:studio": "yarn workspace studio deploy",
+    "dev:blog": "yarn workspace laurenashpole-blog dev",
+    "dev:site": "yarn workspace laurenashpole-site dev",
+    "dev:studio": "yarn workspace studio dev",
     "lint": "eslint ."
   },
   "devDependencies": {

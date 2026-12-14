@@ -12,8 +12,13 @@ coverage
 .next
 out
 
+# sanity
+.sanity
+*.ndjson
+
 # production
 build
+dist
 
 # misc
 .DS_Store
