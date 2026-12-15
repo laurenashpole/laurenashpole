@@ -1,6 +1,6 @@
 {
   "name": "laurenashpole-blog",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -19,8 +19,8 @@
     "playwright-aws-lambda": "^0.8.0",
     "playwright-core": "^1.22.2",
     "prismjs": "^1.29.0",
-    "react": "18",
-    "react-dom": "18",
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
     "react-intersection-observer": "^8.32.0",
     "react-responsive": "^8.2.0",
     "whatwg-fetch": "^3.6.2"

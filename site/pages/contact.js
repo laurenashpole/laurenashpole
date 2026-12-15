@@ -48,7 +48,7 @@ const Contact = () => {
 
       setIsProcessing(false);
       setIsComplete(true);
-    } catch (err) {
+    } catch {
       setIsProcessing(false);
       setErrors({
         general: 'There was an error sending your message! Please try again.',

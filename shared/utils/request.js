@@ -22,6 +22,6 @@ export async function request({ method, body, endpoint }) {
 
     throw new Error(response.statusText);
   } catch (err) {
-    throw new Error(err);
+    throw new Error(err, { cause: err });
   }
 }

@@ -52,7 +52,7 @@ async function fulfillOrder(order) {
 
     transporter.close();
   } catch (err) {
-    throw new Error(err);
+    throw new Error(err, { cause: err });
   }
 }
 

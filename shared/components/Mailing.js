@@ -33,7 +33,7 @@ const Mailing = ({ location, isInline, onSignup }) => {
 
       setButtonText('Success!');
       onSignup && onSignup instanceof Function && onSignup(e);
-    } catch (err) {
+    } catch {
       setButtonText('Error! Try again.');
     }
   };

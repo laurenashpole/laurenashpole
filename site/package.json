@@ -1,6 +1,7 @@
 {
   "name": "laurenashpole-site",
   "version": "1.0.0",
+  "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -14,8 +15,8 @@
     "next": "^14.2.33",
     "next-sanity": "^5.4.6",
     "nodemailer": "^7.0.5",
-    "react": "18",
-    "react-dom": "18",
+    "react": "^19.2.2",
+    "react-dom": "^19.2.2",
     "react-icons": "^5.5.0",
     "superagent": "^6.1.0",
     "whatwg-fetch": "^3.4.1"
